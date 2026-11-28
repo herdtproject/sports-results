@@ -286,10 +286,12 @@
           "opponent": "Cincinnati Bearcats",
           "opponentAbbr": "CIN",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q4",
           "tv": [
             "Fox"
-          ]
+          ],
+          "worthWatching": true
         }
       ]
     },
@@ -372,5 +374,5 @@
       ]
     }
   ],
-  "updated": "2026-11-28T10:32Z"
+  "updated": "2026-11-28T23:50Z"
 }
