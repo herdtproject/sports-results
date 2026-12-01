@@ -69,7 +69,11 @@
           "opponent": "Milwaukee Bucks",
           "opponentAbbr": "MIL",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-          "state": "upcoming"
+          "state": "upcoming",
+          "tv": [
+            "KJZZ-TV",
+            "Jazz+"
+          ]
         }
       ]
     },
@@ -198,12 +202,14 @@
           "opponent": "Montreal Canadiens",
           "opponentAbbr": "MTL",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "P2",
           "tv": [
             "ESPN+",
             "Utah 16",
             "Mammoth+"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401892842",
@@ -355,5 +361,5 @@
       ]
     }
   ],
-  "updated": "2026-11-30T02:58Z"
+  "updated": "2026-12-01T03:55Z"
 }
