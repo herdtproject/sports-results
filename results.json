@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910075",
+          "date": "2026-12-02T03:00Z",
+          "home": false,
+          "opponent": "Golden State Warriors",
+          "opponentAbbr": "GS",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401910053",
           "date": "2026-11-29T22:00Z",
           "home": true,
@@ -27,28 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401910044",
-          "date": "2026-11-24T03:00Z",
-          "home": false,
-          "opponent": "Los Angeles Lakers",
-          "opponentAbbr": "LAL",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910075",
-          "date": "2026-12-02T03:00Z",
-          "home": false,
-          "opponent": "Golden State Warriors",
-          "opponentAbbr": "GS",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-          "state": "upcoming"
-        },
         {
           "id": "401910089",
           "date": "2026-12-04T03:00Z",
@@ -69,6 +60,19 @@
           "opponent": "Milwaukee Bucks",
           "opponentAbbr": "MIL",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+          "state": "upcoming",
+          "tv": [
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401937115",
+          "date": "2026-12-11T03:00Z",
+          "home": false,
+          "opponent": "Los Angeles Lakers",
+          "opponentAbbr": "LAL",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
           "state": "upcoming",
           "tv": [
             "KJZZ-TV",
@@ -359,5 +363,5 @@
       ]
     }
   ],
-  "updated": "2026-12-01T22:08Z"
+  "updated": "2026-12-02T17:25Z"
 }
