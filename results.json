@@ -47,11 +47,13 @@
           "opponent": "Milwaukee Bucks",
           "opponentAbbr": "MIL",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q2",
           "tv": [
             "KJZZ-TV",
             "Jazz+"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401937115",
@@ -128,10 +130,12 @@
           "opponent": "New England Patriots",
           "opponentAbbr": "NE",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q2",
           "tv": [
             "CBS"
-          ]
+          ],
+          "worthWatching": false
         },
         {
           "id": "401873122",
@@ -282,7 +286,20 @@
           "result": "W"
         }
       ],
-      "upcoming": []
+      "upcoming": [
+        {
+          "id": "401874295",
+          "date": "2026-12-19T01:00Z",
+          "home": true,
+          "opponent": "Indiana Hoosiers",
+          "opponentAbbr": "IU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN"
+          ]
+        }
+      ]
     },
     {
       "name": "BYU Men's Basketball",
@@ -363,5 +380,5 @@
       ]
     }
   ],
-  "updated": "2026-12-06T07:45Z"
+  "updated": "2026-12-06T22:55Z"
 }
