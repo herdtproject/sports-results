@@ -293,6 +293,16 @@
       "color": "#0047ba",
       "recent": [
         {
+          "id": "401920738",
+          "date": "2026-12-05T21:00Z",
+          "home": true,
+          "opponent": "Northwestern Wildcats",
+          "opponentAbbr": "NU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401921716",
           "date": "2026-11-25T22:30Z",
           "home": false,
@@ -311,31 +321,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401921708",
-          "date": "2026-11-23T22:00Z",
-          "home": true,
-          "opponent": "Washington Huskies",
-          "opponentAbbr": "WASH",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401920738",
-          "date": "2026-12-05T21:00Z",
-          "home": true,
-          "opponent": "Northwestern Wildcats",
-          "opponentAbbr": "NU",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-          "state": "upcoming",
-          "tv": [
-            "Peacock"
-          ]
-        },
         {
           "id": "401921743",
           "date": "2026-12-10T03:00Z",
@@ -359,9 +347,21 @@
           "tv": [
             "CBSSN"
           ]
+        },
+        {
+          "id": "401921744",
+          "date": "2026-12-16T02:00Z",
+          "home": true,
+          "opponent": "Weber State Wildcats",
+          "opponentAbbr": "WEB",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN+"
+          ]
         }
       ]
     }
   ],
-  "updated": "2026-12-04T09:52Z"
+  "updated": "2026-12-06T00:16Z"
 }
