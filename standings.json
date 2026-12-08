@@ -717,10 +717,10 @@
      "name": "Capitals",
      "abbr": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
-     "record": "14-13-0",
-     "main": "28",
+     "record": "15-13-0",
+     "main": "30",
      "mainLabel": "PTS",
-     "streak": "W1",
+     "streak": "W2",
      "seed": 11,
      "mine": false,
      "status": "out",
@@ -983,10 +983,10 @@
      "name": "Canucks",
      "abbr": "VAN",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
-     "record": "6-24-2",
+     "record": "6-25-2",
      "main": "14",
      "mainLabel": "PTS",
-     "streak": "L7",
+     "streak": "L8",
      "seed": 16,
      "mine": false,
      "status": "out",
@@ -1361,10 +1361,10 @@
      "name": "Cowboys",
      "abbr": "DAL",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-     "record": "5-7",
-     "main": ".417",
+     "record": "5-8",
+     "main": ".385",
      "mainLabel": "PCT",
-     "streak": "L1",
+     "streak": "L2",
      "seed": 11,
      "mine": false,
      "status": "out",
@@ -1435,10 +1435,10 @@
      "main": ".583",
      "mainLabel": "PCT",
      "streak": "W1",
-     "seed": 8,
+     "seed": 7,
      "mine": false,
-     "status": "out",
-     "rank": 8
+     "status": "wc",
+     "rank": 7
     },
     "29": {
      "id": "29",
@@ -1496,6 +1496,20 @@
      "status": "out",
      "rank": 16
     },
+    "22": {
+     "id": "22",
+     "name": "Cardinals",
+     "abbr": "ARI",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+     "record": "4-9",
+     "main": ".308",
+     "mainLabel": "PCT",
+     "streak": "W1",
+     "seed": 14,
+     "mine": false,
+     "status": "out",
+     "rank": 14
+    },
     "25": {
      "id": "25",
      "name": "49ers",
@@ -1510,6 +1524,20 @@
      "status": "div",
      "rank": 1
     },
+    "26": {
+     "id": "26",
+     "name": "Seahawks",
+     "abbr": "SEA",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "record": "7-5",
+     "main": ".583",
+     "mainLabel": "PCT",
+     "streak": "W1",
+     "seed": 8,
+     "mine": false,
+     "status": "out",
+     "rank": 8
+    },
     "14": {
      "id": "14",
      "name": "Rams",
@@ -1519,38 +1547,10 @@
      "main": ".583",
      "mainLabel": "PCT",
      "streak": "L1",
-     "seed": 7,
-     "mine": false,
-     "status": "wc",
-     "rank": 7
-    },
-    "26": {
-     "id": "26",
-     "name": "Seahawks",
-     "abbr": "SEA",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-     "record": "6-5",
-     "main": ".545",
-     "mainLabel": "PCT",
-     "streak": "L1",
      "seed": 9,
      "mine": false,
      "status": "out",
      "rank": 9
-    },
-    "22": {
-     "id": "22",
-     "name": "Cardinals",
-     "abbr": "ARI",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-     "record": "4-9",
-     "main": ".308",
-     "mainLabel": "PCT",
-     "streak": "W1",
-     "seed": 14,
-     "mine": false,
-     "status": "out",
-     "rank": 14
     }
    },
    "conferences": [
@@ -1650,8 +1650,8 @@
        "name": "West",
        "ids": [
         "25",
-        "14",
         "26",
+        "14",
         "22"
        ]
       }
@@ -1663,9 +1663,9 @@
       "29",
       "8",
       "16",
-      "14",
       "9",
       "26",
+      "14",
       "28",
       "6",
       "27",
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T03:50Z"
+ "updated": "2026-12-08T15:06Z"
 }
