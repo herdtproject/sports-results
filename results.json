@@ -306,6 +306,16 @@
       "color": "#0047ba",
       "recent": [
         {
+          "id": "401921743",
+          "date": "2026-12-10T03:00Z",
+          "home": true,
+          "opponent": "Utah State Aggies",
+          "opponentAbbr": "USU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401920738",
           "date": "2026-12-05T21:00Z",
           "home": true,
@@ -324,33 +334,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401921709",
-          "date": "2026-11-24T19:30Z",
-          "home": true,
-          "opponent": "Ole Miss Rebels",
-          "opponentAbbr": "MISS",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401921743",
-          "date": "2026-12-10T03:00Z",
-          "home": true,
-          "opponent": "Utah State Aggies",
-          "opponentAbbr": "USU",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
-          "state": "live",
-          "period": "H1",
-          "tv": [
-            "FS1"
-          ],
-          "worthWatching": true
-        },
         {
           "id": "401920162",
           "date": "2026-12-12T21:30Z",
@@ -374,9 +360,21 @@
           "tv": [
             "ESPN+"
           ]
+        },
+        {
+          "id": "401921677",
+          "date": "2026-12-20T03:00Z",
+          "home": false,
+          "opponent": "San Diego State Aztecs",
+          "opponentAbbr": "SDSU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+          "state": "upcoming",
+          "tv": [
+            "USA Net"
+          ]
         }
       ]
     }
   ],
-  "updated": "2026-12-10T03:52Z"
+  "updated": "2026-12-10T19:08Z"
 }

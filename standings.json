@@ -927,10 +927,10 @@
      "name": "Sharks",
      "abbr": "SJ",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
-     "record": "14-17-3",
+     "record": "14-18-3",
      "main": "31",
      "mainLabel": "PTS",
-     "streak": "W1",
+     "streak": "L1",
      "seed": 11,
      "mine": false,
      "status": "out",
@@ -950,6 +950,20 @@
      "status": "out",
      "rank": 12
     },
+    "8": {
+     "id": "8",
+     "name": "Kings",
+     "abbr": "LA",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
+     "record": "13-13-2",
+     "main": "28",
+     "mainLabel": "PTS",
+     "streak": "W2",
+     "seed": 13,
+     "mine": false,
+     "status": "out",
+     "rank": 13
+    },
     "3": {
      "id": "3",
      "name": "Flames",
@@ -957,20 +971,6 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
      "record": "13-17-2",
      "main": "28",
-     "mainLabel": "PTS",
-     "streak": "W1",
-     "seed": 13,
-     "mine": false,
-     "status": "out",
-     "rank": 13
-    },
-    "8": {
-     "id": "8",
-     "name": "Kings",
-     "abbr": "LA",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-     "record": "12-13-2",
-     "main": "26",
      "mainLabel": "PTS",
      "streak": "W1",
      "seed": 14,
@@ -1070,8 +1070,8 @@
         "124292",
         "18",
         "25",
-        "3",
         "8",
+        "3",
         "22"
        ]
       }
@@ -1089,8 +1089,8 @@
       "28",
       "18",
       "25",
-      "3",
       "8",
+      "3",
       "4",
       "22"
      ],
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T03:52Z"
+ "updated": "2026-12-10T19:08Z"
 }
