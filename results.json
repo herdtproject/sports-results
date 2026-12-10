@@ -344,10 +344,12 @@
           "opponent": "Utah State Aggies",
           "opponentAbbr": "USU",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "H1",
           "tv": [
             "FS1"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401920162",
@@ -376,5 +378,5 @@
       ]
     }
   ],
-  "updated": "2026-12-07T03:57Z"
+  "updated": "2026-12-10T03:52Z"
 }
