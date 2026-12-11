@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401937115",
+          "date": "2026-12-11T03:00Z",
+          "home": false,
+          "opponent": "Los Angeles Lakers",
+          "opponentAbbr": "LAL",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401937097",
           "date": "2026-12-06T22:00Z",
           "home": true,
@@ -27,32 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401910075",
-          "date": "2026-12-02T03:00Z",
-          "home": false,
-          "opponent": "Golden State Warriors",
-          "opponentAbbr": "GS",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401937115",
-          "date": "2026-12-11T03:00Z",
-          "home": false,
-          "opponent": "Los Angeles Lakers",
-          "opponentAbbr": "LAL",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-          "state": "upcoming",
-          "tv": [
-            "KJZZ-TV",
-            "Jazz+"
-          ]
-        },
         {
           "id": "401910096",
           "date": "2026-12-13T02:30Z",
@@ -73,6 +60,19 @@
           "opponent": "Minnesota Timberwolves",
           "opponentAbbr": "MIN",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+          "state": "upcoming",
+          "tv": [
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910124",
+          "date": "2026-12-17T01:00Z",
+          "home": false,
+          "opponent": "Chicago Bulls",
+          "opponentAbbr": "CHI",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "state": "upcoming",
           "tv": [
             "KJZZ-TV",
@@ -168,6 +168,16 @@
       "color": "#000000",
       "recent": [
         {
+          "id": "401892902",
+          "date": "2026-12-11T02:00Z",
+          "home": true,
+          "opponent": "St. Louis Blues",
+          "opponentAbbr": "STL",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401892869",
           "date": "2026-12-06T03:00Z",
           "home": false,
@@ -186,33 +196,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401892842",
-          "date": "2026-12-03T02:30Z",
-          "home": true,
-          "opponent": "Winnipeg Jets",
-          "opponentAbbr": "WPG",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401892902",
-          "date": "2026-12-11T02:00Z",
-          "home": true,
-          "opponent": "St. Louis Blues",
-          "opponentAbbr": "STL",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
-          "state": "upcoming",
-          "tv": [
-            "ESPN+",
-            "Utah 16",
-            "Mammoth+"
-          ]
-        },
         {
           "id": "401892917",
           "date": "2026-12-13T00:00Z",
@@ -234,6 +220,20 @@
           "opponent": "Colorado Avalanche",
           "opponentAbbr": "COL",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN+",
+            "Utah 16",
+            "Mammoth+"
+          ]
+        },
+        {
+          "id": "401892940",
+          "date": "2026-12-16T02:00Z",
+          "home": true,
+          "opponent": "New York Islanders",
+          "opponentAbbr": "NYI",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
           "state": "upcoming",
           "tv": [
             "ESPN+",
@@ -376,5 +376,5 @@
       ]
     }
   ],
-  "updated": "2026-12-10T19:08Z"
+  "updated": "2026-12-11T09:42Z"
 }
