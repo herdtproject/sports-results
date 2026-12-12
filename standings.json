@@ -908,6 +908,20 @@
      "status": "div",
      "rank": 3
     },
+    "18": {
+     "id": "18",
+     "name": "Sharks",
+     "abbr": "SJ",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
+     "record": "15-18-3",
+     "main": "33",
+     "mainLabel": "PTS",
+     "streak": "W1",
+     "seed": 10,
+     "mine": false,
+     "status": "div",
+     "rank": 8
+    },
     "25": {
      "id": "25",
      "name": "Ducks",
@@ -917,10 +931,10 @@
      "main": "32",
      "mainLabel": "PTS",
      "streak": "W1",
-     "seed": 10,
+     "seed": 11,
      "mine": false,
-     "status": "div",
-     "rank": 8
+     "status": "out",
+     "rank": 11
     },
     "124292": {
      "id": "124292",
@@ -931,20 +945,6 @@
      "main": "31",
      "mainLabel": "PTS",
      "streak": "L2",
-     "seed": 11,
-     "mine": false,
-     "status": "out",
-     "rank": 11
-    },
-    "18": {
-     "id": "18",
-     "name": "Sharks",
-     "abbr": "SJ",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
-     "record": "14-18-3",
-     "main": "31",
-     "mainLabel": "PTS",
-     "streak": "L1",
      "seed": 12,
      "mine": false,
      "status": "out",
@@ -969,10 +969,10 @@
      "name": "Kings",
      "abbr": "LA",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-     "record": "13-13-2",
+     "record": "13-14-2",
      "main": "28",
      "mainLabel": "PTS",
-     "streak": "W2",
+     "streak": "L1",
      "seed": 14,
      "mine": false,
      "status": "out",
@@ -1067,9 +1067,9 @@
        "ids": [
         "6",
         "37",
+        "18",
         "25",
         "124292",
-        "18",
         "3",
         "8",
         "22"
@@ -1084,11 +1084,11 @@
       "9",
       "27",
       "19",
-      "25",
+      "18",
       "129764",
       "28",
+      "25",
       "124292",
-      "18",
       "3",
       "8",
       "4",
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T02:54Z"
+ "updated": "2026-12-12T17:38Z"
 }
