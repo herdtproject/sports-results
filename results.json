@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910096",
+          "date": "2026-12-13T02:30Z",
+          "home": true,
+          "opponent": "Denver Nuggets",
+          "opponentAbbr": "DEN",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401937115",
           "date": "2026-12-11T03:00Z",
           "home": false,
@@ -27,32 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401910089",
-          "date": "2026-12-04T03:00Z",
-          "home": false,
-          "opponent": "Portland Trail Blazers",
-          "opponentAbbr": "POR",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910096",
-          "date": "2026-12-13T02:30Z",
-          "home": true,
-          "opponent": "Denver Nuggets",
-          "opponentAbbr": "DEN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-          "state": "upcoming",
-          "tv": [
-            "KJZZ-TV",
-            "Jazz+"
-          ]
-        },
         {
           "id": "401910113",
           "date": "2026-12-15T02:00Z",
@@ -73,6 +60,19 @@
           "opponent": "Chicago Bulls",
           "opponentAbbr": "CHI",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+          "state": "upcoming",
+          "tv": [
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910136",
+          "date": "2026-12-19T00:30Z",
+          "home": false,
+          "opponent": "Boston Celtics",
+          "opponentAbbr": "BOS",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
           "state": "upcoming",
           "tv": [
             "KJZZ-TV",
@@ -168,6 +168,16 @@
       "color": "#000000",
       "recent": [
         {
+          "id": "401892917",
+          "date": "2026-12-13T00:00Z",
+          "home": false,
+          "opponent": "Chicago Blackhawks",
+          "opponentAbbr": "CHI",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401892902",
           "date": "2026-12-11T02:00Z",
           "home": true,
@@ -186,33 +196,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401892853",
-          "date": "2026-12-04T03:00Z",
-          "home": false,
-          "opponent": "Vegas Golden Knights",
-          "opponentAbbr": "VGK",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401892917",
-          "date": "2026-12-13T00:00Z",
-          "home": false,
-          "opponent": "Chicago Blackhawks",
-          "opponentAbbr": "CHI",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
-          "state": "upcoming",
-          "tv": [
-            "ESPN+",
-            "Utah 16",
-            "Mammoth+"
-          ]
-        },
         {
           "id": "401892929",
           "date": "2026-12-15T02:00Z",
@@ -234,6 +220,20 @@
           "opponent": "New York Islanders",
           "opponentAbbr": "NYI",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN+",
+            "Utah 16",
+            "Mammoth+"
+          ]
+        },
+        {
+          "id": "401892953",
+          "date": "2026-12-18T02:00Z",
+          "home": true,
+          "opponent": "Carolina Hurricanes",
+          "opponentAbbr": "CAR",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
           "state": "upcoming",
           "tv": [
             "ESPN+",
@@ -306,6 +306,16 @@
       "color": "#0047ba",
       "recent": [
         {
+          "id": "401920162",
+          "date": "2026-12-12T21:30Z",
+          "home": true,
+          "opponent": "Cal State Fullerton Titans",
+          "opponentAbbr": "CSUF",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401921743",
           "date": "2026-12-10T03:00Z",
           "home": true,
@@ -324,31 +334,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401921716",
-          "date": "2026-11-25T22:30Z",
-          "home": false,
-          "opponent": "Providence Friars",
-          "opponentAbbr": "PROV",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401920162",
-          "date": "2026-12-12T21:30Z",
-          "home": true,
-          "opponent": "Cal State Fullerton Titans",
-          "opponentAbbr": "CSUF",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
-          "state": "upcoming",
-          "tv": [
-            "CBSSN"
-          ]
-        },
         {
           "id": "401921744",
           "date": "2026-12-16T02:00Z",
@@ -372,9 +360,21 @@
           "tv": [
             "USA Net"
           ]
+        },
+        {
+          "id": "401921745",
+          "date": "2026-12-23T02:00Z",
+          "home": true,
+          "opponent": "La Salle Explorers",
+          "opponentAbbr": "LAS",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN+"
+          ]
         }
       ]
     }
   ],
-  "updated": "2026-12-11T09:42Z"
+  "updated": "2026-12-13T07:04Z"
 }
