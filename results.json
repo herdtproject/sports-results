@@ -252,32 +252,32 @@
       "color": "#0047ba",
       "recent": [
         {
-          "id": "401856876",
-          "date": "2026-11-28T20:30Z",
+          "id": "401778319",
+          "date": "2025-12-27T20:40Z",
           "home": true,
-          "opponent": "Cincinnati Bearcats",
-          "opponentAbbr": "CIN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+          "opponent": "Georgia Tech Yellow Jackets",
+          "opponentAbbr": "GT",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
           "state": "final",
           "result": "W"
         },
         {
-          "id": "401856866",
-          "date": "2026-11-21T17:00Z",
+          "id": "401777327",
+          "date": "2025-12-06T17:00Z",
           "home": false,
-          "opponent": "Kansas Jayhawks",
-          "opponentAbbr": "KU",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+          "opponent": "Texas Tech Red Raiders",
+          "opponentAbbr": "TTU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
           "state": "final",
-          "result": "W"
+          "result": "L"
         },
         {
-          "id": "401856858",
-          "date": "2026-11-15T00:00Z",
+          "id": "401756963",
+          "date": "2025-11-29T18:00Z",
           "home": true,
-          "opponent": "Baylor Bears",
-          "opponentAbbr": "BAY",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+          "opponent": "UCF Knights",
+          "opponentAbbr": "UCF",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
           "state": "final",
           "result": "W"
         }
@@ -376,5 +376,5 @@
       ]
     }
   ],
-  "updated": "2026-12-13T07:04Z"
+  "updated": "2026-12-13T22:46Z"
 }
