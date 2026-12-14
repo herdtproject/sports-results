@@ -90,6 +90,16 @@
       "color": "#00338d",
       "recent": [
         {
+          "id": "401873122",
+          "date": "2026-12-14T01:20Z",
+          "home": false,
+          "opponent": "Green Bay Packers",
+          "opponentAbbr": "GB",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401873105",
           "date": "2026-12-06T21:25Z",
           "home": false,
@@ -108,31 +118,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401873070",
-          "date": "2026-11-22T18:00Z",
-          "home": true,
-          "opponent": "Miami Dolphins",
-          "opponentAbbr": "MIA",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401873122",
-          "date": "2026-12-14T01:20Z",
-          "home": false,
-          "opponent": "Green Bay Packers",
-          "opponentAbbr": "GB",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "state": "upcoming",
-          "tv": [
-            "NBC"
-          ]
-        },
         {
           "id": "401873126",
           "date": "2026-12-20T01:20Z",
@@ -155,6 +143,18 @@
           "state": "upcoming",
           "tv": [
             "Netflix"
+          ]
+        },
+        {
+          "id": "401873161",
+          "date": "2027-01-03T18:00Z",
+          "home": false,
+          "opponent": "Miami Dolphins",
+          "opponentAbbr": "MIA",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+          "state": "upcoming",
+          "tv": [
+            "CBS"
           ]
         }
       ]
@@ -376,5 +376,5 @@
       ]
     }
   ],
-  "updated": "2026-12-13T22:46Z"
+  "updated": "2026-12-14T10:16Z"
 }
