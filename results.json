@@ -206,12 +206,14 @@
           "opponent": "New York Islanders",
           "opponentAbbr": "NYI",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "P2",
           "tv": [
             "ESPN+",
             "Utah 16",
             "Mammoth+"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401892953",
@@ -345,10 +347,12 @@
           "opponent": "Weber State Wildcats",
           "opponentAbbr": "WEB",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "H2",
           "tv": [
             "ESPN+"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401921677",
@@ -377,5 +381,5 @@
       ]
     }
   ],
-  "updated": "2026-12-15T07:44Z"
+  "updated": "2026-12-16T03:14Z"
 }
