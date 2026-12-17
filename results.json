@@ -47,11 +47,13 @@
           "opponent": "Chicago Bulls",
           "opponentAbbr": "CHI",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q3",
           "tv": [
             "KJZZ-TV",
             "Jazz+"
-          ]
+          ],
+          "worthWatching": false
         },
         {
           "id": "401910136",
@@ -377,5 +379,5 @@
       ]
     }
   ],
-  "updated": "2026-12-16T14:29Z"
+  "updated": "2026-12-17T02:32Z"
 }
