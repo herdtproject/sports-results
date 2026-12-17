@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910124",
+          "date": "2026-12-17T01:00Z",
+          "home": false,
+          "opponent": "Chicago Bulls",
+          "opponentAbbr": "CHI",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401910113",
           "date": "2026-12-15T02:00Z",
           "home": true,
@@ -27,34 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401937115",
-          "date": "2026-12-11T03:00Z",
-          "home": false,
-          "opponent": "Los Angeles Lakers",
-          "opponentAbbr": "LAL",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910124",
-          "date": "2026-12-17T01:00Z",
-          "home": false,
-          "opponent": "Chicago Bulls",
-          "opponentAbbr": "CHI",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-          "state": "live",
-          "period": "Q3",
-          "tv": [
-            "KJZZ-TV",
-            "Jazz+"
-          ],
-          "worthWatching": false
-        },
         {
           "id": "401910136",
           "date": "2026-12-19T00:30Z",
@@ -75,6 +60,19 @@
           "opponent": "Cleveland Cavaliers",
           "opponentAbbr": "CLE",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+          "state": "upcoming",
+          "tv": [
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910178",
+          "date": "2026-12-24T00:30Z",
+          "home": false,
+          "opponent": "New York Knicks",
+          "opponentAbbr": "NY",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
           "state": "upcoming",
           "tv": [
             "KJZZ-TV",
@@ -379,5 +377,5 @@
       ]
     }
   ],
-  "updated": "2026-12-17T02:32Z"
+  "updated": "2026-12-17T08:48Z"
 }
