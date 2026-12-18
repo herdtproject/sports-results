@@ -206,12 +206,14 @@
           "opponent": "Carolina Hurricanes",
           "opponentAbbr": "CAR",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "P1",
           "tv": [
             "ESPN+",
             "Utah 16",
             "Mammoth+"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401892963",
@@ -377,5 +379,5 @@
       ]
     }
   ],
-  "updated": "2026-12-17T08:48Z"
+  "updated": "2026-12-18T02:29Z"
 }
