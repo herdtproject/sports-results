@@ -168,6 +168,16 @@
       "color": "#000000",
       "recent": [
         {
+          "id": "401892953",
+          "date": "2026-12-18T02:00Z",
+          "home": true,
+          "opponent": "Carolina Hurricanes",
+          "opponentAbbr": "CAR",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401892940",
           "date": "2026-12-16T02:00Z",
           "home": true,
@@ -186,35 +196,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401892917",
-          "date": "2026-12-13T00:00Z",
-          "home": false,
-          "opponent": "Chicago Blackhawks",
-          "opponentAbbr": "CHI",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401892953",
-          "date": "2026-12-18T02:00Z",
-          "home": true,
-          "opponent": "Carolina Hurricanes",
-          "opponentAbbr": "CAR",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
-          "state": "live",
-          "period": "P1",
-          "tv": [
-            "ESPN+",
-            "Utah 16",
-            "Mammoth+"
-          ],
-          "worthWatching": true
-        },
         {
           "id": "401892963",
           "date": "2026-12-19T20:30Z",
@@ -236,6 +220,20 @@
           "opponent": "Vancouver Canucks",
           "opponentAbbr": "VAN",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN+",
+            "Utah 16",
+            "Mammoth+"
+          ]
+        },
+        {
+          "id": "401893003",
+          "date": "2026-12-27T03:00Z",
+          "home": false,
+          "opponent": "Los Angeles Kings",
+          "opponentAbbr": "LA",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
           "state": "upcoming",
           "tv": [
             "ESPN+",
@@ -379,5 +377,5 @@
       ]
     }
   ],
-  "updated": "2026-12-18T02:29Z"
+  "updated": "2026-12-18T08:40Z"
 }
