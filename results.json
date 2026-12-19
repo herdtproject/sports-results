@@ -47,12 +47,14 @@
           "opponent": "Boston Celtics",
           "opponentAbbr": "BOS",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q3",
           "tv": [
             "NBA League Pass",
             "KJZZ-TV",
             "Jazz+"
-          ]
+          ],
+          "worthWatching": false
         },
         {
           "id": "401910152",
@@ -293,11 +295,13 @@
           "opponent": "Indiana Hoosiers",
           "opponentAbbr": "IU",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q2",
           "tv": [
             "ESPN",
             "ERADM"
-          ]
+          ],
+          "worthWatching": true
         }
       ]
     },
@@ -380,5 +384,5 @@
       ]
     }
   ],
-  "updated": "2026-12-18T23:17Z"
+  "updated": "2026-12-19T02:18Z"
 }
