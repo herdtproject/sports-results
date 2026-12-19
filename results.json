@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910136",
+          "date": "2026-12-19T00:30Z",
+          "home": false,
+          "opponent": "Boston Celtics",
+          "opponentAbbr": "BOS",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401910124",
           "date": "2026-12-17T01:00Z",
           "home": false,
@@ -27,35 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401910096",
-          "date": "2026-12-13T02:30Z",
-          "home": true,
-          "opponent": "Denver Nuggets",
-          "opponentAbbr": "DEN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910136",
-          "date": "2026-12-19T00:30Z",
-          "home": false,
-          "opponent": "Boston Celtics",
-          "opponentAbbr": "BOS",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-          "state": "live",
-          "period": "Q3",
-          "tv": [
-            "NBA League Pass",
-            "KJZZ-TV",
-            "Jazz+"
-          ],
-          "worthWatching": false
-        },
         {
           "id": "401910152",
           "date": "2026-12-20T23:00Z",
@@ -80,6 +64,19 @@
           "state": "upcoming",
           "tv": [
             "NBA League Pass",
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910189",
+          "date": "2026-12-26T22:00Z",
+          "home": true,
+          "opponent": "Indiana Pacers",
+          "opponentAbbr": "IND",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "state": "upcoming",
+          "tv": [
             "KJZZ-TV",
             "Jazz+"
           ]
@@ -257,6 +254,16 @@
       "color": "#0047ba",
       "recent": [
         {
+          "id": "401874295",
+          "date": "2026-12-19T01:00Z",
+          "home": true,
+          "opponent": "Indiana Hoosiers",
+          "opponentAbbr": "IU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401778319",
           "date": "2025-12-27T20:40Z",
           "home": true,
@@ -275,33 +282,21 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401756963",
-          "date": "2025-11-29T18:00Z",
-          "home": true,
-          "opponent": "UCF Knights",
-          "opponentAbbr": "UCF",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
         {
-          "id": "401874295",
-          "date": "2026-12-19T01:00Z",
-          "home": true,
-          "opponent": "Indiana Hoosiers",
-          "opponentAbbr": "IU",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-          "state": "live",
-          "period": "Q2",
+          "id": "401874342",
+          "date": "2027-01-01T21:00Z",
+          "home": false,
+          "opponent": "Georgia Bulldogs",
+          "opponentAbbr": "UGA",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+          "state": "upcoming",
           "tv": [
-            "ESPN",
-            "ERADM"
-          ],
-          "worthWatching": true
+            "ABC",
+            "ESPN"
+          ]
         }
       ]
     },
@@ -384,5 +379,5 @@
       ]
     }
   ],
-  "updated": "2026-12-19T02:18Z"
+  "updated": "2026-12-19T08:06Z"
 }
