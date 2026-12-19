@@ -208,12 +208,14 @@
           "opponent": "Edmonton Oilers",
           "opponentAbbr": "EDM",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "P1",
           "tv": [
             "ESPN+",
             "Utah 16",
             "Mammoth+"
-          ]
+          ],
+          "worthWatching": false
         },
         {
           "id": "401892981",
@@ -379,5 +381,5 @@
       ]
     }
   ],
-  "updated": "2026-12-19T08:06Z"
+  "updated": "2026-12-19T21:29Z"
 }
