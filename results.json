@@ -92,6 +92,16 @@
       "color": "#00338d",
       "recent": [
         {
+          "id": "401873126",
+          "date": "2026-12-20T01:20Z",
+          "home": true,
+          "opponent": "Chicago Bears",
+          "opponentAbbr": "CHI",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401873122",
           "date": "2026-12-14T01:20Z",
           "home": false,
@@ -110,33 +120,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401873082",
-          "date": "2026-11-27T01:20Z",
-          "home": true,
-          "opponent": "Kansas City Chiefs",
-          "opponentAbbr": "KC",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401873126",
-          "date": "2026-12-20T01:20Z",
-          "home": true,
-          "opponent": "Chicago Bears",
-          "opponentAbbr": "CHI",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "state": "live",
-          "period": "Q4",
-          "tv": [
-            "CBS"
-          ],
-          "worthWatching": true
-        },
         {
           "id": "401873142",
           "date": "2026-12-25T21:30Z",
@@ -160,6 +146,15 @@
           "tv": [
             "CBS"
           ]
+        },
+        {
+          "id": "401873181",
+          "date": "2027-01-10T05:00Z",
+          "home": true,
+          "opponent": "New York Jets",
+          "opponentAbbr": "NYJ",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+          "state": "upcoming"
         }
       ]
     },
@@ -311,6 +306,16 @@
       "color": "#0047ba",
       "recent": [
         {
+          "id": "401921677",
+          "date": "2026-12-20T03:00Z",
+          "home": false,
+          "opponent": "San Diego State Aztecs",
+          "opponentAbbr": "SDSU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401921744",
           "date": "2026-12-16T02:00Z",
           "home": true,
@@ -329,33 +334,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401921743",
-          "date": "2026-12-10T03:00Z",
-          "home": true,
-          "opponent": "Utah State Aggies",
-          "opponentAbbr": "USU",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401921677",
-          "date": "2026-12-20T03:00Z",
-          "home": false,
-          "opponent": "San Diego State Aztecs",
-          "opponentAbbr": "SDSU",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-          "state": "live",
-          "period": "H1",
-          "tv": [
-            "USA Net"
-          ],
-          "worthWatching": true
-        },
         {
           "id": "401921745",
           "date": "2026-12-23T02:00Z",
@@ -379,9 +360,21 @@
           "tv": [
             "ESPN2"
           ]
+        },
+        {
+          "id": "401922783",
+          "date": "2027-01-07T03:30Z",
+          "home": true,
+          "opponent": "Cincinnati Bearcats",
+          "opponentAbbr": "CIN",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+          "state": "upcoming",
+          "tv": [
+            "FS1"
+          ]
         }
       ]
     }
   ],
-  "updated": "2026-12-20T03:56Z"
+  "updated": "2026-12-20T09:53Z"
 }
