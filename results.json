@@ -130,10 +130,12 @@
           "opponent": "Chicago Bears",
           "opponentAbbr": "CHI",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q4",
           "tv": [
             "CBS"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401873142",
@@ -347,10 +349,12 @@
           "opponent": "San Diego State Aztecs",
           "opponentAbbr": "SDSU",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "H1",
           "tv": [
             "USA Net"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401921745",
@@ -379,5 +383,5 @@
       ]
     }
   ],
-  "updated": "2026-12-19T23:58Z"
+  "updated": "2026-12-20T03:56Z"
 }
