@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910152",
+          "date": "2026-12-20T23:00Z",
+          "home": false,
+          "opponent": "Cleveland Cavaliers",
+          "opponentAbbr": "CLE",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401910136",
           "date": "2026-12-19T00:30Z",
           "home": false,
@@ -27,33 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401910113",
-          "date": "2026-12-15T02:00Z",
-          "home": true,
-          "opponent": "Minnesota Timberwolves",
-          "opponentAbbr": "MIN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910152",
-          "date": "2026-12-20T23:00Z",
-          "home": false,
-          "opponent": "Cleveland Cavaliers",
-          "opponentAbbr": "CLE",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-          "state": "upcoming",
-          "tv": [
-            "NBA League Pass",
-            "KJZZ-TV",
-            "Jazz+"
-          ]
-        },
         {
           "id": "401910178",
           "date": "2026-12-24T00:30Z",
@@ -77,6 +63,20 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
           "state": "upcoming",
           "tv": [
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910200",
+          "date": "2026-12-27T23:00Z",
+          "home": false,
+          "opponent": "Sacramento Kings",
+          "opponentAbbr": "SAC",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+          "state": "upcoming",
+          "tv": [
+            "NBA League Pass",
             "KJZZ-TV",
             "Jazz+"
           ]
@@ -376,5 +376,5 @@
       ]
     }
   ],
-  "updated": "2026-12-20T09:53Z"
+  "updated": "2026-12-21T01:35Z"
 }
