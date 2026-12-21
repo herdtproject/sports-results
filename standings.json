@@ -647,10 +647,10 @@
      "name": "Maple Leafs",
      "abbr": "TOR",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-     "record": "12-19-6",
+     "record": "12-20-6",
      "main": "30",
      "mainLabel": "PTS",
-     "streak": "L4",
+     "streak": "L5",
      "seed": 16,
      "mine": false,
      "status": "out",
@@ -717,10 +717,10 @@
      "name": "Capitals",
      "abbr": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
-     "record": "18-15-0",
-     "main": "36",
+     "record": "19-15-0",
+     "main": "38",
      "mainLabel": "PTS",
-     "streak": "L2",
+     "streak": "W1",
      "seed": 11,
      "mine": false,
      "status": "out",
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T07:50Z"
+ "updated": "2026-12-21T23:45Z"
 }
