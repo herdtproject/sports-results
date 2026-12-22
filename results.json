@@ -167,6 +167,16 @@
       "color": "#000000",
       "recent": [
         {
+          "id": "401892981",
+          "date": "2026-12-22T02:00Z",
+          "home": false,
+          "opponent": "Vancouver Canucks",
+          "opponentAbbr": "VAN",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401892963",
           "date": "2026-12-19T20:30Z",
           "home": false,
@@ -185,35 +195,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401892940",
-          "date": "2026-12-16T02:00Z",
-          "home": true,
-          "opponent": "New York Islanders",
-          "opponentAbbr": "NYI",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
-          "state": "final",
-          "result": "OTL"
         }
       ],
       "upcoming": [
-        {
-          "id": "401892981",
-          "date": "2026-12-22T02:00Z",
-          "home": false,
-          "opponent": "Vancouver Canucks",
-          "opponentAbbr": "VAN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
-          "state": "live",
-          "period": "P3",
-          "tv": [
-            "ESPN+",
-            "Utah 16",
-            "Mammoth+"
-          ],
-          "worthWatching": false
-        },
         {
           "id": "401893003",
           "date": "2026-12-27T03:00Z",
@@ -240,6 +224,19 @@
             "ESPN+",
             "Utah 16",
             "Mammoth+"
+          ]
+        },
+        {
+          "id": "401891812",
+          "date": "2026-12-31T23:00Z",
+          "home": true,
+          "opponent": "Colorado Avalanche",
+          "opponentAbbr": "COL",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
+          "state": "upcoming",
+          "tv": [
+            "TNT",
+            "truTV"
           ]
         }
       ]
@@ -378,5 +375,5 @@
       ]
     }
   ],
-  "updated": "2026-12-22T04:19Z"
+  "updated": "2026-12-22T11:48Z"
 }
