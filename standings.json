@@ -23,10 +23,10 @@
      "name": "Raptors",
      "abbr": "TOR",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-     "record": "12-16",
-     "main": ".429",
+     "record": "12-17",
+     "main": ".414",
      "mainLabel": "PCT",
-     "streak": "W2",
+     "streak": "L1",
      "seed": 9,
      "mine": false,
      "status": "playin",
@@ -149,14 +149,14 @@
      "name": "Wizards",
      "abbr": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-     "record": "10-19",
-     "main": ".345",
+     "record": "11-19",
+     "main": ".367",
      "mainLabel": "PCT",
-     "streak": "L1",
-     "seed": 14,
+     "streak": "W1",
+     "seed": 13,
      "mine": false,
      "status": "out",
-     "rank": 14
+     "rank": 13
     },
     "30": {
      "id": "30",
@@ -167,10 +167,10 @@
      "main": ".357",
      "mainLabel": "PCT",
      "streak": "W1",
-     "seed": 13,
+     "seed": 14,
      "mine": false,
      "status": "out",
-     "rank": 13
+     "rank": 14
     },
     "19": {
      "id": "19",
@@ -455,8 +455,8 @@
         "14",
         "1",
         "19",
-        "30",
-        "27"
+        "27",
+        "30"
        ]
       }
      ],
@@ -473,8 +473,8 @@
       "4",
       "11",
       "17",
-      "30",
       "27",
+      "30",
       "15"
      ],
      "cuts": [
@@ -577,10 +577,10 @@
      "name": "Lightning",
      "abbr": "TB",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
-     "record": "20-12-4",
-     "main": "44",
+     "record": "20-12-5",
+     "main": "45",
      "mainLabel": "PTS",
-     "streak": "L1",
+     "streak": "L2",
      "seed": 5,
      "mine": false,
      "status": "div",
@@ -591,10 +591,10 @@
      "name": "Canadiens",
      "abbr": "MTL",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
-     "record": "18-12-7",
-     "main": "43",
+     "record": "18-12-8",
+     "main": "44",
      "mainLabel": "PTS",
-     "streak": "W1",
+     "streak": "L1",
      "seed": 6,
      "mine": false,
      "status": "wc",
@@ -605,10 +605,10 @@
      "name": "Sabres",
      "abbr": "BUF",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
-     "record": "18-13-5",
-     "main": "41",
+     "record": "19-13-5",
+     "main": "43",
      "mainLabel": "PTS",
-     "streak": "W5",
+     "streak": "W6",
      "seed": 7,
      "mine": false,
      "status": "wc",
@@ -619,38 +619,38 @@
      "name": "Bruins",
      "abbr": "BOS",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
-     "record": "19-16-1",
+     "record": "19-17-1",
      "main": "39",
      "mainLabel": "PTS",
-     "streak": "L3",
-     "seed": 9,
+     "streak": "L4",
+     "seed": 10,
      "mine": false,
      "status": "out",
-     "rank": 9
+     "rank": 10
     },
     "5": {
      "id": "5",
      "name": "Red Wings",
      "abbr": "DET",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
-     "record": "13-18-5",
-     "main": "31",
+     "record": "14-18-5",
+     "main": "33",
      "mainLabel": "PTS",
-     "streak": "W1",
-     "seed": 15,
+     "streak": "W2",
+     "seed": 14,
      "mine": false,
      "status": "out",
-     "rank": 15
+     "rank": 14
     },
     "21": {
      "id": "21",
      "name": "Maple Leafs",
      "abbr": "TOR",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-     "record": "12-20-6",
+     "record": "12-21-6",
      "main": "30",
      "mainLabel": "PTS",
-     "streak": "L5",
+     "streak": "L6",
      "seed": 16,
      "mine": false,
      "status": "out",
@@ -675,10 +675,10 @@
      "name": "Devils",
      "abbr": "NJ",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-     "record": "27-10-0",
+     "record": "27-11-0",
      "main": "54",
      "mainLabel": "PTS",
-     "streak": "L1",
+     "streak": "L2",
      "seed": 2,
      "mine": false,
      "status": "div",
@@ -689,10 +689,10 @@
      "name": "Islanders",
      "abbr": "NYI",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
-     "record": "17-12-7",
-     "main": "41",
+     "record": "18-12-7",
+     "main": "43",
      "mainLabel": "PTS",
-     "streak": "W2",
+     "streak": "W3",
      "seed": 8,
      "mine": false,
      "status": "div",
@@ -703,14 +703,14 @@
      "name": "Rangers",
      "abbr": "NYR",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
-     "record": "18-16-3",
-     "main": "39",
+     "record": "19-16-3",
+     "main": "41",
      "mainLabel": "PTS",
-     "streak": "L3",
-     "seed": 10,
+     "streak": "W1",
+     "seed": 9,
      "mine": false,
      "status": "out",
-     "rank": 10
+     "rank": 9
     },
     "23": {
      "id": "23",
@@ -726,6 +726,20 @@
      "status": "out",
      "rank": 11
     },
+    "29": {
+     "id": "29",
+     "name": "Blue Jackets",
+     "abbr": "CBJ",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
+     "record": "18-17-1",
+     "main": "37",
+     "mainLabel": "PTS",
+     "streak": "W4",
+     "seed": 12,
+     "mine": false,
+     "status": "out",
+     "rank": 12
+    },
     "15": {
      "id": "15",
      "name": "Flyers",
@@ -735,20 +749,6 @@
      "main": "37",
      "mainLabel": "PTS",
      "streak": "L1",
-     "seed": 12,
-     "mine": false,
-     "status": "out",
-     "rank": 12
-    },
-    "29": {
-     "id": "29",
-     "name": "Blue Jackets",
-     "abbr": "CBJ",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
-     "record": "17-17-1",
-     "main": "35",
-     "mainLabel": "PTS",
-     "streak": "W3",
      "seed": 13,
      "mine": false,
      "status": "out",
@@ -759,14 +759,14 @@
      "name": "Penguins",
      "abbr": "PIT",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
-     "record": "15-18-3",
+     "record": "15-19-3",
      "main": "33",
      "mainLabel": "PTS",
-     "streak": "W1",
-     "seed": 14,
+     "streak": "L1",
+     "seed": 15,
      "mine": false,
      "status": "out",
-     "rank": 14
+     "rank": 15
     },
     "30": {
      "id": "30",
@@ -796,6 +796,20 @@
      "status": "div",
      "rank": 3
     },
+    "19": {
+     "id": "19",
+     "name": "Blues",
+     "abbr": "STL",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+     "record": "21-14-4",
+     "main": "46",
+     "mainLabel": "PTS",
+     "streak": "W4",
+     "seed": 5,
+     "mine": false,
+     "status": "div",
+     "rank": 5
+    },
     "27": {
      "id": "27",
      "name": "Predators",
@@ -805,10 +819,10 @@
      "main": "45",
      "mainLabel": "PTS",
      "streak": "W2",
-     "seed": 5,
+     "seed": 6,
      "mine": false,
-     "status": "div",
-     "rank": 5
+     "status": "wc",
+     "rank": 6
     },
     "129764": {
      "id": "129764",
@@ -819,10 +833,10 @@
      "main": "45",
      "mainLabel": "PTS",
      "streak": "L2",
-     "seed": 6,
+     "seed": 7,
      "mine": true,
      "status": "wc",
-     "rank": 6
+     "rank": 7
     },
     "9": {
      "id": "9",
@@ -833,20 +847,6 @@
      "main": "44",
      "mainLabel": "PTS",
      "streak": "W1",
-     "seed": 7,
-     "mine": false,
-     "status": "wc",
-     "rank": 7
-    },
-    "19": {
-     "id": "19",
-     "name": "Blues",
-     "abbr": "STL",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
-     "record": "20-14-4",
-     "main": "44",
-     "mainLabel": "PTS",
-     "streak": "W3",
      "seed": 8,
      "mine": false,
      "status": "out",
@@ -1018,8 +1018,8 @@
         "12",
         "13",
         "23",
-        "15",
         "29",
+        "15",
         "16"
        ]
       }
@@ -1033,13 +1033,13 @@
       "10",
       "2",
       "12",
-      "1",
       "13",
+      "1",
       "23",
-      "15",
       "29",
-      "16",
+      "15",
       "5",
+      "16",
       "21"
      ],
      "cuts": [
@@ -1054,10 +1054,10 @@
        "ids": [
         "30",
         "17",
+        "19",
         "27",
         "129764",
         "9",
-        "19",
         "28",
         "4"
        ]
@@ -1081,11 +1081,11 @@
       "30",
       "17",
       "37",
+      "19",
       "27",
       "129764",
-      "9",
       "18",
-      "19",
+      "9",
       "28",
       "124292",
       "25",
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T11:48Z"
+ "updated": "2026-12-23T03:28Z"
 }

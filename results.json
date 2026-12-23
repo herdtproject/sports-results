@@ -343,10 +343,12 @@
           "opponent": "La Salle Explorers",
           "opponentAbbr": "LAS",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "H2",
           "tv": [
             "ESPN+"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401922770",
@@ -375,5 +377,5 @@
       ]
     }
   ],
-  "updated": "2026-12-22T11:48Z"
+  "updated": "2026-12-23T03:28Z"
 }
