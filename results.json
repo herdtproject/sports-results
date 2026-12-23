@@ -305,6 +305,16 @@
       "color": "#0047ba",
       "recent": [
         {
+          "id": "401921745",
+          "date": "2026-12-23T02:00Z",
+          "home": true,
+          "opponent": "La Salle Explorers",
+          "opponentAbbr": "LAS",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401921677",
           "date": "2026-12-20T03:00Z",
           "home": false,
@@ -323,33 +333,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401920162",
-          "date": "2026-12-12T21:30Z",
-          "home": true,
-          "opponent": "Cal State Fullerton Titans",
-          "opponentAbbr": "CSUF",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401921745",
-          "date": "2026-12-23T02:00Z",
-          "home": true,
-          "opponent": "La Salle Explorers",
-          "opponentAbbr": "LAS",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
-          "state": "live",
-          "period": "H2",
-          "tv": [
-            "ESPN+"
-          ],
-          "worthWatching": true
-        },
         {
           "id": "401922770",
           "date": "2027-01-03T03:00Z",
@@ -373,9 +359,21 @@
           "tv": [
             "FS1"
           ]
+        },
+        {
+          "id": "401922788",
+          "date": "2027-01-09T18:00Z",
+          "home": true,
+          "opponent": "Kansas Jayhawks",
+          "opponentAbbr": "KU",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN"
+          ]
         }
       ]
     }
   ],
-  "updated": "2026-12-23T03:28Z"
+  "updated": "2026-12-23T10:41Z"
 }
