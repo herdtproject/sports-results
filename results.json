@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910178",
+          "date": "2026-12-24T00:30Z",
+          "home": false,
+          "opponent": "New York Knicks",
+          "opponentAbbr": "NY",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401910152",
           "date": "2026-12-20T23:00Z",
           "home": false,
@@ -27,35 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401910124",
-          "date": "2026-12-17T01:00Z",
-          "home": false,
-          "opponent": "Chicago Bulls",
-          "opponentAbbr": "CHI",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910178",
-          "date": "2026-12-24T00:30Z",
-          "home": false,
-          "opponent": "New York Knicks",
-          "opponentAbbr": "NY",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-          "state": "live",
-          "period": "Q4",
-          "tv": [
-            "NBA League Pass",
-            "KJZZ-TV",
-            "Jazz+"
-          ],
-          "worthWatching": true
-        },
         {
           "id": "401910189",
           "date": "2026-12-26T22:00Z",
@@ -79,6 +63,19 @@
           "state": "upcoming",
           "tv": [
             "NBA League Pass",
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910224",
+          "date": "2026-12-31T02:00Z",
+          "home": true,
+          "opponent": "New York Knicks",
+          "opponentAbbr": "NY",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+          "state": "upcoming",
+          "tv": [
             "KJZZ-TV",
             "Jazz+"
           ]
@@ -377,5 +374,5 @@
       ]
     }
   ],
-  "updated": "2026-12-24T02:33Z"
+  "updated": "2026-12-24T09:16Z"
 }
