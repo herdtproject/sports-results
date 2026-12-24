@@ -121,10 +121,10 @@
      "name": "Cavaliers",
      "abbr": "CLE",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-     "record": "13-17",
-     "main": ".433",
+     "record": "14-17",
+     "main": ".452",
      "mainLabel": "PCT",
-     "streak": "W2",
+     "streak": "W3",
      "seed": 8,
      "mine": false,
      "status": "playin",
@@ -135,10 +135,10 @@
      "name": "Pistons",
      "abbr": "DET",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-     "record": "17-12",
-     "main": ".586",
+     "record": "17-13",
+     "main": ".567",
      "mainLabel": "PCT",
-     "streak": "W1",
+     "streak": "L1",
      "seed": 5,
      "mine": false,
      "status": "in",
@@ -149,14 +149,14 @@
      "name": "Wizards",
      "abbr": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-     "record": "11-19",
-     "main": ".367",
+     "record": "11-20",
+     "main": ".355",
      "mainLabel": "PCT",
-     "streak": "W1",
-     "seed": 13,
+     "streak": "L1",
+     "seed": 14,
      "mine": false,
      "status": "out",
-     "rank": 13
+     "rank": 14
     },
     "30": {
      "id": "30",
@@ -167,10 +167,10 @@
      "main": ".357",
      "mainLabel": "PCT",
      "streak": "W1",
-     "seed": 14,
+     "seed": 13,
      "mine": false,
      "status": "out",
-     "rank": 14
+     "rank": 13
     },
     "19": {
      "id": "19",
@@ -191,10 +191,10 @@
      "name": "Hawks",
      "abbr": "ATL",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-     "record": "17-11",
-     "main": ".607",
+     "record": "18-11",
+     "main": ".621",
      "mainLabel": "PCT",
-     "streak": "L1",
+     "streak": "W1",
      "seed": 4,
      "mine": false,
      "status": "in",
@@ -455,8 +455,8 @@
         "14",
         "1",
         "19",
-        "27",
-        "30"
+        "30",
+        "27"
        ]
       }
      ],
@@ -473,8 +473,8 @@
       "4",
       "11",
       "17",
-      "27",
       "30",
+      "27",
       "15"
      ],
      "cuts": [
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T10:41Z"
+ "updated": "2026-12-24T02:33Z"
 }

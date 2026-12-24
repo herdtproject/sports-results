@@ -47,12 +47,14 @@
           "opponent": "New York Knicks",
           "opponentAbbr": "NY",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q4",
           "tv": [
             "NBA League Pass",
             "KJZZ-TV",
             "Jazz+"
-          ]
+          ],
+          "worthWatching": true
         },
         {
           "id": "401910189",
@@ -375,5 +377,5 @@
       ]
     }
   ],
-  "updated": "2026-12-23T10:41Z"
+  "updated": "2026-12-24T02:33Z"
 }
