@@ -37,10 +37,10 @@
      "name": "Knicks",
      "abbr": "NY",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-     "record": "15-15",
-     "main": ".500",
+     "record": "15-16",
+     "main": ".484",
      "mainLabel": "PCT",
-     "streak": "L3",
+     "streak": "L4",
      "seed": 7,
      "mine": false,
      "status": "playin",
@@ -415,10 +415,10 @@
      "name": "Spurs",
      "abbr": "SA",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-     "record": "26-6",
-     "main": ".813",
+     "record": "27-6",
+     "main": ".818",
      "mainLabel": "PCT",
-     "streak": "W3",
+     "streak": "W4",
      "seed": 1,
      "mine": false,
      "status": "in",
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T08:03Z"
+ "updated": "2026-12-25T20:51Z"
 }
