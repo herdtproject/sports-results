@@ -1235,10 +1235,10 @@
      "name": "Texans",
      "abbr": "HOU",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-     "record": "5-9",
-     "main": ".357",
+     "record": "6-9",
+     "main": ".400",
      "mainLabel": "PCT",
-     "streak": "L3",
+     "streak": "W1",
      "seed": 9,
      "mine": false,
      "status": "out",
@@ -1347,10 +1347,10 @@
      "name": "Eagles",
      "abbr": "PHI",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-     "record": "4-10",
-     "main": ".286",
+     "record": "4-11",
+     "main": ".267",
      "mainLabel": "PCT",
-     "streak": "L3",
+     "streak": "L4",
      "seed": 16,
      "mine": false,
      "status": "out",
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T09:16Z"
+ "updated": "2026-12-25T08:03Z"
 }
