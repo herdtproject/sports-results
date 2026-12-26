@@ -91,6 +91,16 @@
       "color": "#00338d",
       "recent": [
         {
+          "id": "401873142",
+          "date": "2026-12-25T21:30Z",
+          "home": false,
+          "opponent": "Denver Broncos",
+          "opponentAbbr": "DEN",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401873126",
           "date": "2026-12-20T01:20Z",
           "home": true,
@@ -109,33 +119,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401873105",
-          "date": "2026-12-06T21:25Z",
-          "home": false,
-          "opponent": "New England Patriots",
-          "opponentAbbr": "NE",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401873142",
-          "date": "2026-12-25T21:30Z",
-          "home": false,
-          "opponent": "Denver Broncos",
-          "opponentAbbr": "DEN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-          "state": "live",
-          "period": "Q4",
-          "tv": [
-            "Netflix"
-          ],
-          "worthWatching": true
-        },
         {
           "id": "401873161",
           "date": "2027-01-03T18:00Z",
@@ -376,5 +362,5 @@
       ]
     }
   ],
-  "updated": "2026-12-26T00:48Z"
+  "updated": "2026-12-26T06:47Z"
 }
