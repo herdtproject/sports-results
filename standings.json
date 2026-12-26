@@ -13,10 +13,10 @@
      "main": ".367",
      "mainLabel": "PCT",
      "streak": "L1",
-     "seed": 13,
+     "seed": 14,
      "mine": false,
      "status": "out",
-     "rank": 13
+     "rank": 14
     },
     "28": {
      "id": "28",
@@ -149,14 +149,14 @@
      "name": "Wizards",
      "abbr": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-     "record": "11-20",
-     "main": ".355",
+     "record": "12-20",
+     "main": ".375",
      "mainLabel": "PCT",
-     "streak": "L1",
-     "seed": 14,
+     "streak": "W1",
+     "seed": 13,
      "mine": false,
      "status": "out",
-     "rank": 14
+     "rank": 13
     },
     "30": {
      "id": "30",
@@ -228,6 +228,20 @@
      "status": "out",
      "rank": 12
     },
+    "22": {
+     "id": "22",
+     "name": "Trail Blazers",
+     "abbr": "POR",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+     "record": "17-14",
+     "main": ".548",
+     "mainLabel": "PCT",
+     "streak": "L3",
+     "seed": 8,
+     "mine": false,
+     "status": "playin",
+     "rank": 8
+    },
     "25": {
      "id": "25",
      "name": "Thunder",
@@ -241,20 +255,6 @@
      "mine": false,
      "status": "playin",
      "rank": 9
-    },
-    "22": {
-     "id": "22",
-     "name": "Trail Blazers",
-     "abbr": "POR",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-     "record": "17-13",
-     "main": ".567",
-     "mainLabel": "PCT",
-     "streak": "L2",
-     "seed": 8,
-     "mine": false,
-     "status": "playin",
-     "rank": 8
     },
     "7": {
      "id": "7",
@@ -473,8 +473,8 @@
       "11",
       "28",
       "30",
-      "17",
       "27",
+      "17",
       "15"
      ],
      "cuts": [
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T06:47Z"
+ "updated": "2026-12-26T22:16Z"
 }

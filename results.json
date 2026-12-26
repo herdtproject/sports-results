@@ -47,11 +47,13 @@
           "opponent": "Indiana Pacers",
           "opponentAbbr": "IND",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q1",
           "tv": [
             "KJZZ-TV",
             "Jazz+"
-          ]
+          ],
+          "worthWatching": false
         },
         {
           "id": "401910200",
@@ -362,5 +364,5 @@
       ]
     }
   ],
-  "updated": "2026-12-26T06:47Z"
+  "updated": "2026-12-26T22:16Z"
 }
