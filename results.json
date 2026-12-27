@@ -154,6 +154,16 @@
       "color": "#000000",
       "recent": [
         {
+          "id": "401893003",
+          "date": "2026-12-27T03:00Z",
+          "home": false,
+          "opponent": "Los Angeles Kings",
+          "opponentAbbr": "LA",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401892981",
           "date": "2026-12-22T02:00Z",
           "home": false,
@@ -172,33 +182,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
           "state": "final",
           "result": "OTL"
-        },
-        {
-          "id": "401892953",
-          "date": "2026-12-18T02:00Z",
-          "home": true,
-          "opponent": "Carolina Hurricanes",
-          "opponentAbbr": "CAR",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401893003",
-          "date": "2026-12-27T03:00Z",
-          "home": false,
-          "opponent": "Los Angeles Kings",
-          "opponentAbbr": "LA",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-          "state": "upcoming",
-          "tv": [
-            "ESPN+",
-            "Utah 16",
-            "Mammoth+"
-          ]
-        },
         {
           "id": "401893027",
           "date": "2026-12-30T02:00Z",
@@ -224,6 +210,19 @@
           "tv": [
             "TNT",
             "truTV"
+          ]
+        },
+        {
+          "id": "401893058",
+          "date": "2027-01-03T03:00Z",
+          "home": true,
+          "opponent": "Vancouver Canucks",
+          "opponentAbbr": "VAN",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+          "state": "upcoming",
+          "tv": [
+            "Utah 16",
+            "Mammoth+"
           ]
         }
       ]
@@ -362,5 +361,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T01:39Z"
+  "updated": "2026-12-27T07:46Z"
 }
