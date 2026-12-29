@@ -221,6 +221,7 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
           "state": "upcoming",
           "tv": [
+            "ESPN+",
             "Utah 16",
             "Mammoth+"
           ]
@@ -361,5 +362,5 @@
       ]
     }
   ],
-  "updated": "2026-12-28T02:47Z"
+  "updated": "2026-12-29T03:31Z"
 }
