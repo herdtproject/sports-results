@@ -154,6 +154,16 @@
       "color": "#000000",
       "recent": [
         {
+          "id": "401893027",
+          "date": "2026-12-30T02:00Z",
+          "home": true,
+          "opponent": "New Jersey Devils",
+          "opponentAbbr": "NJ",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+          "state": "final",
+          "result": "W"
+        },
+        {
           "id": "401893003",
           "date": "2026-12-27T03:00Z",
           "home": false,
@@ -172,33 +182,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401892963",
-          "date": "2026-12-19T20:30Z",
-          "home": false,
-          "opponent": "Edmonton Oilers",
-          "opponentAbbr": "EDM",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
-          "state": "final",
-          "result": "OTL"
         }
       ],
       "upcoming": [
-        {
-          "id": "401893027",
-          "date": "2026-12-30T02:00Z",
-          "home": true,
-          "opponent": "New Jersey Devils",
-          "opponentAbbr": "NJ",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-          "state": "upcoming",
-          "tv": [
-            "ESPN+",
-            "Utah 16",
-            "Mammoth+"
-          ]
-        },
         {
           "id": "401891812",
           "date": "2026-12-31T23:00Z",
@@ -219,6 +205,20 @@
           "opponent": "Vancouver Canucks",
           "opponentAbbr": "VAN",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+          "state": "upcoming",
+          "tv": [
+            "ESPN+",
+            "Utah 16",
+            "Mammoth+"
+          ]
+        },
+        {
+          "id": "401893078",
+          "date": "2027-01-06T02:00Z",
+          "home": true,
+          "opponent": "Ottawa Senators",
+          "opponentAbbr": "OTT",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
           "state": "upcoming",
           "tv": [
             "ESPN+",
@@ -362,5 +362,5 @@
       ]
     }
   ],
-  "updated": "2026-12-29T03:31Z"
+  "updated": "2026-12-30T06:59Z"
 }
