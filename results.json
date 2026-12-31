@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910224",
+          "date": "2026-12-31T02:00Z",
+          "home": true,
+          "opponent": "New York Knicks",
+          "opponentAbbr": "NY",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401910200",
           "date": "2026-12-27T23:00Z",
           "home": false,
@@ -27,32 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
           "state": "final",
           "result": "L"
-        },
-        {
-          "id": "401910178",
-          "date": "2026-12-24T00:30Z",
-          "home": false,
-          "opponent": "New York Knicks",
-          "opponentAbbr": "NY",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-          "state": "final",
-          "result": "W"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910224",
-          "date": "2026-12-31T02:00Z",
-          "home": true,
-          "opponent": "New York Knicks",
-          "opponentAbbr": "NY",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-          "state": "upcoming",
-          "tv": [
-            "KJZZ-TV",
-            "Jazz+"
-          ]
-        },
         {
           "id": "401910240",
           "date": "2027-01-02T02:30Z",
@@ -76,6 +63,19 @@
           "state": "upcoming",
           "tv": [
             "NBA League Pass",
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910263",
+          "date": "2027-01-05T02:00Z",
+          "home": true,
+          "opponent": "Brooklyn Nets",
+          "opponentAbbr": "BKN",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+          "state": "upcoming",
+          "tv": [
             "KJZZ-TV",
             "Jazz+"
           ]
@@ -362,5 +362,5 @@
       ]
     }
   ],
-  "updated": "2026-12-30T06:59Z"
+  "updated": "2026-12-31T08:35Z"
 }
