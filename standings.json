@@ -623,10 +623,10 @@
      "main": "43",
      "mainLabel": "PTS",
      "streak": "W2",
-     "seed": 10,
+     "seed": 11,
      "mine": false,
      "status": "out",
-     "rank": 10
+     "rank": 11
     },
     "5": {
      "id": "5",
@@ -684,20 +684,6 @@
      "status": "div",
      "rank": 2
     },
-    "12": {
-     "id": "12",
-     "name": "Islanders",
-     "abbr": "NYI",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
-     "record": "19-13-7",
-     "main": "45",
-     "mainLabel": "PTS",
-     "streak": "W1",
-     "seed": 8,
-     "mine": false,
-     "status": "div",
-     "rank": 8
-    },
     "13": {
      "id": "13",
      "name": "Rangers",
@@ -707,6 +693,20 @@
      "main": "45",
      "mainLabel": "PTS",
      "streak": "W3",
+     "seed": 8,
+     "mine": false,
+     "status": "div",
+     "rank": 8
+    },
+    "12": {
+     "id": "12",
+     "name": "Islanders",
+     "abbr": "NYI",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+     "record": "19-14-7",
+     "main": "45",
+     "mainLabel": "PTS",
+     "streak": "L1",
      "seed": 9,
      "mine": false,
      "status": "out",
@@ -717,14 +717,14 @@
      "name": "Capitals",
      "abbr": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
-     "record": "21-15-0",
-     "main": "42",
+     "record": "22-15-0",
+     "main": "44",
      "mainLabel": "PTS",
-     "streak": "W3",
-     "seed": 11,
+     "streak": "W4",
+     "seed": 10,
      "mine": false,
      "status": "out",
-     "rank": 11
+     "rank": 10
     },
     "29": {
      "id": "29",
@@ -1015,8 +1015,8 @@
        "ids": [
         "7",
         "11",
-        "12",
         "13",
+        "12",
         "23",
         "29",
         "15",
@@ -1032,10 +1032,10 @@
       "10",
       "20",
       "2",
-      "12",
       "13",
-      "1",
+      "12",
       "23",
+      "1",
       "29",
       "15",
       "5",
@@ -1681,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T06:59Z"
+ "updated": "2026-12-31T01:39Z"
 }
