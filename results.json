@@ -276,11 +276,13 @@
           "opponent": "Georgia Bulldogs",
           "opponentAbbr": "UGA",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-          "state": "upcoming",
+          "state": "live",
+          "period": "Q4",
           "tv": [
             "ABC",
             "ESPN"
-          ]
+          ],
+          "worthWatching": false
         }
       ]
     },
@@ -363,5 +365,5 @@
       ]
     }
   ],
-  "updated": "2027-01-01T02:50Z"
+  "updated": "2027-01-01T23:58Z"
 }
