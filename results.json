@@ -9,6 +9,16 @@
       "color": "#4e008e",
       "recent": [
         {
+          "id": "401910240",
+          "date": "2027-01-02T02:30Z",
+          "home": true,
+          "opponent": "Boston Celtics",
+          "opponentAbbr": "BOS",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401910224",
           "date": "2026-12-31T02:00Z",
           "home": true,
@@ -27,32 +37,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401910189",
-          "date": "2026-12-26T22:00Z",
-          "home": true,
-          "opponent": "Indiana Pacers",
-          "opponentAbbr": "IND",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-          "state": "final",
-          "result": "L"
         }
       ],
       "upcoming": [
-        {
-          "id": "401910240",
-          "date": "2027-01-02T02:30Z",
-          "home": true,
-          "opponent": "Boston Celtics",
-          "opponentAbbr": "BOS",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-          "state": "upcoming",
-          "tv": [
-            "KJZZ-TV",
-            "Jazz+"
-          ]
-        },
         {
           "id": "401910247",
           "date": "2027-01-03T01:00Z",
@@ -71,6 +58,19 @@
           "id": "401910263",
           "date": "2027-01-05T02:00Z",
           "home": true,
+          "opponent": "Brooklyn Nets",
+          "opponentAbbr": "BKN",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+          "state": "upcoming",
+          "tv": [
+            "KJZZ-TV",
+            "Jazz+"
+          ]
+        },
+        {
+          "id": "401910274",
+          "date": "2027-01-07T00:30Z",
+          "home": false,
           "opponent": "Brooklyn Nets",
           "opponentAbbr": "BKN",
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
@@ -238,6 +238,16 @@
       "color": "#0047ba",
       "recent": [
         {
+          "id": "401874342",
+          "date": "2027-01-01T21:00Z",
+          "home": false,
+          "opponent": "Georgia Bulldogs",
+          "opponentAbbr": "UGA",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+          "state": "final",
+          "result": "L"
+        },
+        {
           "id": "401874295",
           "date": "2026-12-19T01:00Z",
           "home": true,
@@ -246,45 +256,9 @@
           "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
           "state": "final",
           "result": "W"
-        },
-        {
-          "id": "401778319",
-          "date": "2025-12-27T20:40Z",
-          "home": true,
-          "opponent": "Georgia Tech Yellow Jackets",
-          "opponentAbbr": "GT",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
-          "state": "final",
-          "result": "W"
-        },
-        {
-          "id": "401777327",
-          "date": "2025-12-06T17:00Z",
-          "home": false,
-          "opponent": "Texas Tech Red Raiders",
-          "opponentAbbr": "TTU",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-          "state": "final",
-          "result": "L"
         }
       ],
-      "upcoming": [
-        {
-          "id": "401874342",
-          "date": "2027-01-01T21:00Z",
-          "home": false,
-          "opponent": "Georgia Bulldogs",
-          "opponentAbbr": "UGA",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-          "state": "live",
-          "period": "Q4",
-          "tv": [
-            "ABC",
-            "ESPN"
-          ],
-          "worthWatching": false
-        }
-      ]
+      "upcoming": []
     },
     {
       "name": "BYU Men's Basketball",
@@ -365,5 +339,5 @@
       ]
     }
   ],
-  "updated": "2027-01-01T23:58Z"
+  "updated": "2027-01-02T05:20Z"
 }
